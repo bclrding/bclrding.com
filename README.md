@@ -4,7 +4,7 @@
 
 ## Overview
 
-[**bclrding.com**](https://bclrding.com) is my personal website and content hub, designed, built, and continuously iterated with **Grok** across 65+ production iterations in just a few weeks. Its first flagship section is the **GTA VI section**: a mobile-first interactive map, illustrated visual guides, and searchable databases of 457 vehicles and 195 weapons. The interface is currently in Chinese, with a consistent deep-purple and neon-pink visual identity across the whole site.
+[**bclrding.com**](https://bclrding.com) is my personal website and content hub, designed, built, and continuously iterated with **Grok** across 65+ production iterations in just one week. Its first flagship section is the **GTA VI section**: a mobile-first interactive map, illustrated visual guides, and searchable databases of 457 vehicles and 195 weapons. The interface is currently in Chinese, with a consistent deep-purple and neon-pink visual identity across the whole site.
 
 ## Screenshots
 
